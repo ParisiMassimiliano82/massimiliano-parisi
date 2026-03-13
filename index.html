@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parisi Massimiliano | Mobilità e Ospitalità a Milano</title>
+
+<style>
+body{
+margin:0;
+font-family:system-ui;
+background:#0f172a;
+color:white;
+scroll-behavior:smooth;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#2563eb,#06b6d4);
+}
+
+header h1{
+font-size:3rem;
+margin-bottom:10px;
+animation:fadeDown 1s ease;
+}
+
+header p{
+max-width:700px;
+font-size:1.2rem;
+opacity:0.9;
+animation:fadeUp 1.2s ease;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 28px;
+background:white;
+color:#2563eb;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+section{
+padding:80px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:2rem;
+color:#38bdf8;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:16px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#334155;
+}
+
+.stars{
+font-size:22px;
+color:#facc15;
+margin-top:10px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+display:inline-block;
+margin:10px;
+padding:12px 20px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+color:white;
+background:#22c55e;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+font-size:24px;
+padding:15px 18px;
+border-radius:50%;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+margin-top:40px;
+font-size:14px;
+}
+
+@keyframes fadeDown{
+from{opacity:0;transform:translateY(-40px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1;transform:translateY(0)}
+}
+</style>
+</head>
+
+<body>
+<header>
+<h1>Parisi Massimiliano</h1>
+<p>
+Mobilità e ospitalità a Milano.  
+Noleggio due Fiat Panda a metano tramite Auting e affitto una CAV sui Navigli tramite Airbnb.  
+Tutti i miei annunci hanno esclusivamente recensioni a 5 stelle.
+</p>
+<a class="btn" href="#servizi">Scopri i servizi</a>
+</header>
+
+<section>
+<h2>Chi Sono</h2>
+<p style="text-align:center;max-width:700px;margin:auto;">
+Sono Massimiliano Parisi e offro servizi affidabili di mobilità e ospitalità a Milano.
+Metto a disposizione due Fiat Panda a metano per il noleggio tramite Auting e una casa vacanze nella splendida zona dei Navigli prenotabile su Airbnb.
+Il mio obiettivo è offrire un servizio semplice, trasparente e di qualità.
+</p>
+</section>
+
+<section id="servizi">
+<h2>I Miei Servizi</h2>
+<div class="grid">
+<div class="card">
+<h3>🚗 Noleggio Fiat Panda</h3>
+<p>
+Due Fiat Panda a metano disponibili su Auting.
+Ideali per muoversi a Milano in modo economico ed ecologico.
+</p>
+</div>
+<div class="card">
+<h3>🏡 Casa Vacanze Navigli</h3>
+<p>
+Accogliente CAV nel cuore dei Navigli, una delle zone più vivaci e caratteristiche di Milano.
+</p>
+<a class="btn" href="https://www.airbnb.it/rooms/1550774321759982873?viralityEntryPoint=1&s=76" target="_blank">
+Guarda su Airbnb
+</a>
+</div>
+<div class="card">
+<h3>⭐ Recensioni</h3>
+<p>
+I miei servizi hanno ricevuto solo recensioni a 5 stelle sia su Airbnb che su Auting.
+</p>
+<div class="stars">
+★★★★★
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Contatti</h2>
+<div class="contact">
+<a href="mailto:parisi254@gmail.com">
+📧 Email
+</a>
+<a href="https://wa.me/393396221327">
+💬 WhatsApp
+</a>
+</div>
+</section>
+
+<footer>
+© 2026 Parisi Massimiliano  
+Mobilità e ospitalità a Milano
+</footer>
+
+<a class="whatsapp" href="https://wa.me/393396221327">💬</a>
+</body>
+</html>
